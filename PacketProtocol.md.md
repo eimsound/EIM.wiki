@@ -37,9 +37,9 @@
 0. 收藏
 1. 插件
 
-### 2 - Refresh Track
+### 2 - Sync Track Info
 
-请求轨道信息
+请求同步轨道信息
 
 | Field Name | Field Type | Notes |
 |----|----|----|
@@ -55,9 +55,9 @@
 |----|----|----|
 | 端序 | int16 | 直接为 1 (short int) |
 
-### 2 - Refresh Track
+### 2 - Sync Track Info
 
-刷新轨道信息
+同步轨道信息
 
 | Field Name | Field Type | Notes |
 |----|----|----|
