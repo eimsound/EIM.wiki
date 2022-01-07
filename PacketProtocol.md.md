@@ -43,6 +43,8 @@
 
 | Field Name | Field Type | Notes |
 |----|----|----|
+| 轨道名 | string | |
+| 颜色 | string | |
 | 序号 | uint8 | 表示在哪个轨道前面添加轨道 |
 | VST标识 | string | 如为空则不加载 |
 
