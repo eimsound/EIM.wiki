@@ -48,6 +48,13 @@
 | 序号 | uint8 | 表示在哪个轨道前面添加轨道 |
 | VST标识 | string | 如为空则不加载 |
 
+### 3 - Refresh Info
+
+刷新全局信息 (轨道/BPM等)
+
+| Field Name | Field Type | Notes |
+|----|----|----|
+
 ## Clientbound
 
 ### 0 - Reply
