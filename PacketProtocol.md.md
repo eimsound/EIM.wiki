@@ -37,13 +37,14 @@
 0. 收藏
 1. 插件
 
-### 2 - Sync Track Info
+### 2 - 新增轨道
 
 请求同步轨道信息
 
 | Field Name | Field Type | Notes |
 |----|----|----|
-| 轨道UUID | string | 如果为空则刷新全部轨道 |
+| 序号 | uint8 | 表示在哪个轨道前面添加轨道 |
+| VST标识 | string | 如为空则不加载 |
 
 ## Clientbound
 
@@ -61,10 +62,10 @@
 
 | Field Name | Field Type | Notes |
 |----|----|----|
-| 轨道数 | int8 | 接下来会有这么多个轨道 |
+| 轨道数 | uint8 | 接下来会有这么多个轨道 |
 | UUID | string |  |
 | 名字 | string |  |
 | 颜色 | string |  |
-| 音量 | int8 |  |
+| 音量 | uint8 |  |
 | 是否静音 | boolean |  |
 | 是否独奏 | boolean |  |
