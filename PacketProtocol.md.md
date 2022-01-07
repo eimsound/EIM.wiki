@@ -5,13 +5,16 @@
 1. 包ID (int8)
 2. 包内容
 
-## Reply
-
-传递一个int16的id, 用于回复信息
-
 ## Serverbound
 
-### 0 - Explorer Get - Reply
+### 0 - Reply
+
+| Field Name | Field Type | Notes |
+|----|----|----|
+| ID | int32 | 用于记录本次事件 |
+| 包体 | ... | 真正的封包内容 |
+
+### 1 - Explorer Get - Reply
 
 导航栏读取
 
@@ -36,7 +39,7 @@
 
 ## Clientbound
 
-### 0 - Project Info
+### 1 - Project Info
 
 项目信息
 
