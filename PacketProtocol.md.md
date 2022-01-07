@@ -11,7 +11,9 @@
 
 ## Serverbound
 
-### 0 (导航栏读取) - Reply
+### 0 - Explorer Get - Reply
+
+导航栏读取
 
 | Field Name | Field Type | Notes |
 |----|----|----|
@@ -34,7 +36,9 @@
 
 ## Clientbound
 
-### 0 (项目信息)
+### 0 - Project Info
+
+项目信息
 
 | Field Name | Field Type | Notes |
 |----|----|----|
