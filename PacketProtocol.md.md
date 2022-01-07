@@ -14,7 +14,7 @@
 | ID | int32 | 用于记录本次事件 |
 | 包体 | ... | 真正的封包内容 |
 
-### 1 - Explorer Get - Reply
+### 1 - Get Explorer Data - Reply
 
 导航栏读取
 
@@ -37,6 +37,14 @@
 0. 收藏
 1. 插件
 
+### 2 - Refresh Track
+
+请求轨道信息
+
+| Field Name | Field Type | Notes |
+|----|----|----|
+| 轨道UUID | string | 如果为空则刷新全部轨道 |
+
 ## Clientbound
 
 ### 1 - Project Info
@@ -46,3 +54,17 @@
 | Field Name | Field Type | Notes |
 |----|----|----|
 | 端序 | int16 | 直接为 1 (short int) |
+
+### 2 - Refresh Track
+
+刷新轨道信息
+
+| Field Name | Field Type | Notes |
+|----|----|----|
+| 轨道数 | int8 | 接下来会有这么多个轨道 |
+| UUID | string |  |
+| 名字 | string |  |
+| 颜色 | string |  |
+| 音量 | int8 |  |
+| 是否静音 | boolean |  |
+| 是否独奏 | boolean |  |
