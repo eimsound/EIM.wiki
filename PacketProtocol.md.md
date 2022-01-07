@@ -37,9 +37,9 @@
 0. 收藏
 1. 插件
 
-### 2 - 新增轨道
+### 2 - CreateTrack
 
-请求同步轨道信息
+新增轨道
 
 | Field Name | Field Type | Notes |
 |----|----|----|
@@ -47,6 +47,10 @@
 | VST标识 | string | 如为空则不加载 |
 
 ## Clientbound
+
+### 0 - Reply
+
+与 Serverbound#0 一致
 
 ### 1 - Project Info
 
