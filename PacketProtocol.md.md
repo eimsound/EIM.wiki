@@ -21,7 +21,7 @@
 | Field Name | Field Type | Notes |
 |----|----|----|
 | BPM | double | |
-| ppqPosition | double | |
+| timeInSeconds | double | |
 | isPlaying | boolean | |
 | timeSigNumerator | uint8 | |
 | timeSigDenominator | uint8 | |
@@ -93,7 +93,8 @@
 |----|----|----|
 | 端序 | int16 | 直接为 1 (short int) |
 | BPM | double | |
-| ppqPosition | double | |
+| timeInSeconds | double | |
+| startTime | int64 | |
 | isPlaying | boolean | |
 | timeSigNumerator | uint8 | |
 | timeSigDenominator | uint8 | |
