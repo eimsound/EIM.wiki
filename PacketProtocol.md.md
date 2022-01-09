@@ -14,7 +14,20 @@
 | ID | int32 | 用于记录本次事件 |
 | 包体 | ... | 真正的封包内容 |
 
-### 1 - Get Explorer Data - Reply
+### 1 - Set Project Status
+
+设置当前工程状态信息
+
+| Field Name | Field Type | Notes |
+|----|----|----|
+| BPM | double | |
+| ppqPosition | double | |
+| isPlaying | boolean | |
+| timeSigNumerator | uint8 | |
+| timeSigDenominator | uint8 | |
+| sampleRate | uint16 | |
+
+### 2 - Get Explorer Data - Reply
 
 导航栏读取
 
@@ -37,7 +50,7 @@
 0. 收藏
 1. 插件
 
-### 2 - CreateTrack
+### 3 - CreateTrack
 
 新增轨道
 
@@ -48,12 +61,23 @@
 | 序号 | uint8 | 表示在哪个轨道前面添加轨道 |
 | VST标识 | string | 如为空则不加载 |
 
-### 3 - Refresh Info
+### 4 - Refresh Info
 
 刷新全局信息 (轨道/BPM等)
 
 | Field Name | Field Type | Notes |
 |----|----|----|
+
+### 5 - MidiMessage
+
+发送midi信息
+
+| Field Name | Field Type | Notes |
+|----|----|----|
+| 轨道下标 | uint8 | |
+| byte1 | uint8 | 看JUCE的定义 |
+| byte2 | uint8 | 看JUCE的定义 |
+| byte3 | uint8 | 看JUCE的定义 |
 
 ## Clientbound
 
@@ -61,13 +85,19 @@
 
 与 Serverbound#0 一致
 
-### 1 - Project Info
+### 1 - Project Status
 
-项目信息
+当前工程状态信息
 
 | Field Name | Field Type | Notes |
 |----|----|----|
 | 端序 | int16 | 直接为 1 (short int) |
+| BPM | double | |
+| ppqPosition | double | |
+| isPlaying | boolean | |
+| timeSigNumerator | uint8 | |
+| timeSigDenominator | uint8 | |
+| sampleRate | uint16 | |
 
 ### 2 - Sync Track Info
 
