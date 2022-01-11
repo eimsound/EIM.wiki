@@ -92,6 +92,7 @@
 | Field Name | Field Type | Notes |
 |----|----|----|
 | 端序 | int16 | 直接为 1 (short int) |
+| PPQ | uint16 | |
 | BPM | double | |
 | timeInSeconds | double | |
 | startTime | int64 | |
@@ -113,3 +114,17 @@
 | 音量 | uint8 |  |
 | 是否静音 | boolean |  |
 | 是否独奏 | boolean |  |
+
+### 3 - Track Midi Data
+
+某些轨道的midi数据
+
+| Field Name | Field Type | Notes |
+|----|----|----|
+| 轨道数 | uint8 | 接下来会有这么多个轨道 |
+| UUID | string |  |
+| MidiOn的数量 | uint16 | 接下来会有这么多个MidiOn |
+| 音符 | uint8 | 1~127 |
+| 力度 | uint8 | 1~127 |
+| 时间 | uint32 | PPQ时间 |
+| 结束时间 | uint32 | 相对于上面那个时间的PPQ时间 |
